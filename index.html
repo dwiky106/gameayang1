@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refleksi Hati - Tes Kedalaman Cinta</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Suara Hati Munel</h1>
+            <p>Sebuah ruang untuk memahami arah dan kedalaman perasaan kita.</p>
+        </header>
+
+        <main id="quiz-container">
+            <div id="question-card" class="card">
+                <div class="progress-bar"><div id="progress"></div></div>
+                <p id="question-text">Memuat pertanyaan...</p>
+                <div class="options">
+                    <button class="btn btn-yes" onclick="handleAnswer(true)">IYA</button>
+                    <button class="btn btn-no" onclick="handleAnswer(false)">TIDAK</button>
+                </div>
+            </div>
+
+            <div id="result-card" class="card hidden">
+                <h2 class="result-title">Hasilnyaaaaa</h2>
+                <div id="result-content"></div>
+                <button class="btn btn-restart" onclick="location.reload()">Mulai Ulang</button>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
